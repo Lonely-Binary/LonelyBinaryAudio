@@ -1,0 +1,41 @@
+#######################################
+# Syntax colouring for Lonely Binary Audio
+# Fields MUST be separated by a TAB, not spaces.
+#######################################
+
+LBAudio	KEYWORD1
+LBAudioBoard	KEYWORD1
+LB_ES8388	KEYWORD1
+
+begin	KEYWORD2
+end	KEYWORD2
+setSampleRate	KEYWORD2
+setInput	KEYWORD2
+setInputGain	KEYWORD2
+read	KEYWORD2
+flushInput	KEYWORD2
+setVolume	KEYWORD2
+mute	KEYWORD2
+write	KEYWORD2
+silence	KEYWORD2
+tone	KEYWORD2
+monitor	KEYWORD2
+key	KEYWORD2
+light	KEYWORD2
+lights	KEYWORD2
+showLights	KEYWORD2
+readKeyAdc	KEYWORD2
+button	KEYWORD2
+setButtonLevels	KEYWORD2
+buttonPressed	KEYWORD2
+LBAudioPlayerOutput	KEYWORD1
+
+LB_S3_STEREO	LITERAL1
+LB_S3_HEADSET	LITERAL1
+LB_S3_VOICEKEY	LITERAL1
+LB_INPUT_MIC	LITERAL1
+LB_INPUT_LINE	LITERAL1
+LB_BUTTON_NONE	LITERAL1
+LB_BUTTON_CENTER	LITERAL1
+LB_BUTTON_PLUS	LITERAL1
+LB_BUTTON_MINUS	LITERAL1

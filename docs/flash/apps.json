@@ -1,0 +1,74 @@
+{
+  "board": "esp32:esp32:esp32s3",
+  "options": "FlashSize=16M,PSRAM=opi,PartitionScheme=huge_app,CDCOnBoot=default",
+  "apps": [
+    {
+      "id": "StereoStreamer",
+      "path": "examples/Apps/StereoStreamer",
+      "board": "ESP32-S3 + Stereo Audio board",
+      "title": "Stereo Streamer",
+      "text": "A network music player for any amplifier or powered speakers: songs from the microSD card, internet radio, line in. With a board in each room, the rooms play together at the same moment.",
+      "steps": [
+        "Connect LINE OUT to an amplifier or powered speakers.",
+        "First start: join the Wi-Fi network \"Stereo-Streamer-xxxx\" with a phone and enter your Wi-Fi.",
+        "Open http://streamer-xxxx.local (xxxx is in that network name): choose Music, Radio or Line in, add songs and stations.",
+        "Several rooms: install it on each board. On the page of the room that plays, tick the other rooms.",
+        "BOOT: click = next, hold 2 s = next source, hold 6 s = set up the Wi-Fi again."
+      ],
+      "image": "images/s3stereo.webp",
+      "tag": "Multi-room network player",
+      "accent": "#f0b35a",
+      "chips": [
+        "Internet radio",
+        "microSD music",
+        "Line in",
+        "Rooms in sync"
+      ]
+    },
+    {
+      "id": "VoiceKey",
+      "path": "examples/Apps/VoiceKey",
+      "options": "USBMode=default",
+      "board": "ESP32-S3 + VoiceKey board",
+      "title": "VoiceKey",
+      "text": "A USB microphone and two keys for coding by voice with an AI agent in the terminal. Hold one key to talk, the other accepts, interrupts and switches mode. A light shows whether the agent is working, waiting for you or finished.",
+      "steps": [
+        "After installing, move the cable to the port marked USB. The computer finds a microphone (\"TinyUSB UAC1\"), a keyboard and a serial port.",
+        "Choose that microphone as the system sound input and turn on voice dictation in your agent.",
+        "Hold KEY1 to talk (it holds Space). KEY2: click = Enter, double click = Esc, long press = Shift+Tab.",
+        "Status light and other key layouts: see tools/voicekey in the repository."
+      ],
+      "image": "images/s3voicekey.webp",
+      "tag": "Talk to your coding agent",
+      "accent": "#7aa2ff",
+      "chips": [
+        "USB microphone",
+        "Hold to talk",
+        "Enter / Esc / mode key",
+        "Agent status light"
+      ]
+    },
+    {
+      "id": "HeadsetPlayer",
+      "path": "examples/Apps/HeadsetPlayer",
+      "board": "ESP32-S3 + Headset Audio board",
+      "title": "Headset Player",
+      "text": "A pocket music player. Plays the songs on the microSD card in random order, favorites three times as often. The headset remote controls it; a web page uploads and deletes songs.",
+      "steps": [
+        "Put .mp3 or .wav files in the top folder of a microSD card, or add them later from the web page.",
+        "Remote: CENTER = play / pause, twice = next, three times = previous, hold = favorite. + and - = volume.",
+        "Hold BOOT for 3 seconds to switch Wi-Fi on. The first time, join the network \"Headset-Player-xxxx\" with a phone and enter your Wi-Fi.",
+        "Open http://headset.local to add, delete and star songs."
+      ],
+      "image": "images/s3headset.webp",
+      "tag": "Pocket music player",
+      "accent": "#35d0c0",
+      "chips": [
+        "microSD",
+        "Headset remote",
+        "Favorites",
+        "Wi-Fi song manager"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+#!/bin/sh
+# Sets the VoiceKey's status light from the computer (macOS and Linux).
+#   voicekey-status working | waiting | done | idle
+# It never fails and never waits: with no board plugged in it does nothing, so it is safe in a hook.
+case "$1" in working|waiting|done|idle) ;; *) echo "usage: voicekey-status working|waiting|done|idle" >&2; exit 0 ;; esac
+for port in /dev/cu.usbmodemVOICEKEY* /dev/serial/by-id/*Lonely_Binary_VoiceKey*; do
+  [ -e "$port" ] || continue
+  ( printf 'status %s\n' "$1" > "$port" ) 2>/dev/null &
+done
+exit 0
