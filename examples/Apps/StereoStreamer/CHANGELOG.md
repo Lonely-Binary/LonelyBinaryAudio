@@ -1,7 +1,6 @@
 # Stereo Streamer
 
-## 1.0.1
-
+## 1.0.1 - 2026-12-31
 - Spoken prompts are in: the player says its address after joining Wi-Fi, and speaks the Wi-Fi and card messages.
 
 ## 1.0.0 - 2026-12-31
