@@ -23,7 +23,7 @@
   Needs the ESP8266Audio library (its MP3 decoder is used). Board: ESP32S3 Dev Module,
   PSRAM: OPI PSRAM, Partition Scheme: Huge APP.
 */
-#define APP_VERSION "1.0.0"
+#define APP_VERSION "1.0.1"
 
 #include <LonelyBinaryAudio.h>
 #include <AudioGeneratorMP3.h>               // only to pull in the ESP8266Audio library

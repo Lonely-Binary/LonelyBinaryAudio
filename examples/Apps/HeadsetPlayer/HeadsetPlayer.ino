@@ -41,7 +41,7 @@
 #include "voice.h"
 #include "page.h"
 
-#define APP_VERSION "1.0.0"
+#define APP_VERSION "1.0.1"
 #ifndef PLAYER_BOARD
 #define PLAYER_BOARD LB_S3_HEADSET
 #endif
